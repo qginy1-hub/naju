@@ -1,0 +1,16 @@
+
+{
+  "name": "naju-sharing-app",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "generate-config": "node ./generate-config.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.38.0",
+    "firebase": "^12.8.0",
+    "lucide-react": "^0.562.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  }
+}
